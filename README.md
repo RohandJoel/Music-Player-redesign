@@ -2,6 +2,14 @@
 
 A UX case study that reimagines the now-playing screen of a music app, so listening feels more immersive and expressive.
 
+<p>
+  <img src="assets/images/spotify/Now%20playing-%20UI.png" width="220" alt="Now playing screen">
+  <img src="assets/images/spotify/Gesture%20Onboarding.png" width="220" alt="Gesture onboarding screen">
+  <img src="assets/images/spotify/Dynamic%20Theming-%20adapts%20to%20album%20art.png" width="220" alt="Dynamic theming screen">
+</p>
+
+**Case study:** https://portfoliorohanjoel.netlify.app/resonance-case-study
+
 ## What the concept adds
 
 - **Lyrics overlay** on the now-playing screen
